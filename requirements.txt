@@ -1,0 +1,4 @@
+fontforge
+psMat
+PIL
+numpy
